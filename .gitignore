@@ -1,0 +1,18 @@
+build/
+*.img
+*.bin
+*.o
+*.elf
+*.map
+*.log
+
+# toolchains / third-party binaries (recommended to keep out of git)
+tools/cross/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
